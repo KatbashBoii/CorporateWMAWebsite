@@ -7,20 +7,19 @@
         <title>WMA Website</title>
 
         <!-- Meta Description (Improves SEO and search engine previews) -->
-        <meta name="description" content="Welcome to this Website for WMA.">
+        <meta name="description" content="Welcome to the Website for WMA.">
 
         <!--StyleSheet-->
         <script src="https://cdn.tailwindcss.com"></script>
     </head>
 
-    <body>
-        <nav class="bg-grey-100 py-4">
-            <div class="max-w-5xl mx-auto border border-red-400">
+    <body class="relative min-h-screen bg-sky-700">
+        <nav class="">
+            <div class="mx-auto bg-sky-300/75 px-4 border border-grey-500">
                 <div class="flex justify-between items-center">
-
                     <!--Logo-->
                     <div>
-                        <div class="shadow p-2">
+                        <div class="p-2">
                             <a>
                                 <img src="assets/logo-wma-normal.png" alt="WMA Logo" class="h-10">
                             </a>
@@ -38,6 +37,7 @@
                             <li><a href="#" class="text-black hover:text-white">News Rooms</a></li>
                             <li><a href="#" class="text-black hover:text-white">FAQs</a></li>
 
+                            <!-- Contact Us button -->
                             <li>
                                 <div class="bg-cyan-300 rounded-full p-2">
                                 <a href="#" class="text-black hover:text-white">Contact Us</a>
@@ -46,11 +46,114 @@
                         </ul>
                     </div>
 
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button class="mobile-menu-button text-black hover:text-white focus:outline-none">
+                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                            </svg>
+                        </button>
+                    </div>
+
                 </div>
             </div>
-            <!-- Mobile navigation -->
-            <div class>
 
+            <!-- Mobile navigation -->
+            <div class="bg-slate-500 mobile-menu p-4 hidden ">
+                <ul class="flex flex-col space-y-2 gap-2 text-center">
+                    <li class="hover:border border-red-400">
+                        <a href="#" class="text-black hover:text-white">Home</a>
+                    </li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">About Us</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Core Business</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Tariffs</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Procurement</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">News Rooms</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">FAQs</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Contact Us</a></li>
+                </ul>
             </div>
         </nav>
+
+        <!--hero section-->
+        <section class="background-image relative bg-emerald-500/50 flex justify-center items-center h-screen max-h-screen py-20 bg-cover bg-center" 
+        style="background-image: url('assets/waves.png');">
+
+            <!--graphics behind the text-->
+            <div class="absolute inset-0 flex justify-center items-center">
+                <img src="assets/turquoise-before.png" alt="Turquoise Before" class="max-w-xl w-96 h-full object-fill opacity-60">
+
+                <div class="absolute inset-0 flex justify-between items-center px-4">
+                    <button class="button-arrow-left">
+                        <img src="assets/long-arrow-left.png" alt="arrow" class="">
+                    </button>
+
+                    <button class="button-arrow-right">
+                        <img src="assets/long-arrow-right.png" alt="arrow" class="">
+                    </button>
+                 </div>
+            </div>
+
+            <div class="relative z-10 text-center py-20">
+                <h1 class="text-4xl font-bold text-white">Welcome to WMA</h1>
+                <p class="text-lg text-white mt-4">Your trusted partner in water management.</p>
+            </div>
+
+        </section>
+
+        <!--news page-->
+        <section class="bg-white">
+            <div>
+                <h1>News page</h1>
+            </div>
+        </section>
+
+        <!--About us/Achievements-->
+        <section class="bg-white">
+            <div>
+                <h1>About us/Achievements</h1>
+            </div>
+        </section>
+
+        <!--corebusiness-->
+        <section class="bg-white">
+            <div>
+                <h1>Core Business</h1>
+            </div>
+        </section>
+
+        <!--Our engagement youtube-->
+        <section class="bg-white">
+            <div>
+                <h1>YOUTUBE GOES HWERE!!!</h1>
+            </div>
+        </section>
+
+        <!--oUR SERVICES-->
+        <section class="bg-white">
+            <div>
+                <h1>Our Services</h1>
+            </div>
+        </section>
+
+        <!--Publications same as corebusiness design wise-->
+        <section class="bg-white">
+            <div>
+                <h1>Publications</h1>
+            </div>
+        </section>
+
+        <!--Facts and figures, need some javascript and stuff here-->
+        <section class="bg-white">
+            <div>
+                <h1>FACTS AND FIGURES</h1>
+            </div>
+        </section>
+
+        <!-- this one i think just ai it or somthing?!-->
+        <footer class="bg-black text-white text-center py-4">
+            <h2>Yah</h2>
+        </footer>
+
+        <script src="javascript.js"></script>
     </body>
