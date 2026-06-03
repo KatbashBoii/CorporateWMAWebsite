@@ -1,0 +1,29 @@
+/* Overlay styles for About Us hover cards */
+.hover-effect {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.65);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  padding: 1rem;
+}
+
+.group:hover .hover-effect {
+  opacity: 1;
+}
+
+.hover-effect-animation {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  text-align: center;
+}
+
+.group:hover .hover-effect-animation {
+  transform: translateY(0);
+  opacity: 1;
+}
+

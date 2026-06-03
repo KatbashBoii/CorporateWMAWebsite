@@ -10,6 +10,7 @@
         <meta name="description" content="Welcome to the Website for WMA.">
 
         <!--StyleSheet-->
+        <link rel="stylesheet" href="stylesheet.css">
         <script src="https://cdn.tailwindcss.com"></script>
     </head>
 
@@ -102,7 +103,7 @@
         </section>
 
         <!--news page-->
-        <section class="bg-white text-center py-10">
+        <section class="bg-white/90 text-center py-10">
             <div>
                 <!--graphics-->
                 <div>
@@ -126,7 +127,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
 
                     <button>
-                        <div class="bg-blue-300 rounded-lg shadow-md p-6 mb-6 mx-auto max-w-md flex flex-col items-center">
+                        <div class="bg-blue-300 rounded-lg shadow-md p-6 mb-6 mx-auto max-w-md flex flex-col items-center transition duration-500 hover:scale-110">
                             <img src="assets/news50px-icon.png" alt="News Icon" class="w-12 h-12 mb-4">
                             <h2 class="text-xl font-bold mb-2 text-slate-700">Amazing News Again!</h2>
                             <p class="text-gray-700">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -134,7 +135,7 @@
                     </button>
 
                     <button>
-                        <div class="bg-blue-300 rounded-lg shadow-md p-6 mb-6 mx-auto max-w-md flex flex-col items-center">
+                        <div class="bg-blue-300 rounded-lg shadow-md p-6 mb-6 mx-auto max-w-md flex flex-col items-center transition duration-500 hover:scale-110">
                             <img src="assets/advert2-50px-icon.png" alt="News Icon" class="w-12 h-12 mb-4">
                             <h2 class="text-xl font-bold mb-2 text-slate-700">Amazing News</h2>
                             <p class="text-gray-700">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
@@ -146,9 +147,107 @@
         </section>
 
         <!--About us/Achievements-->
-        <section class="bg-slate-300/50 text-center py-10">
-            <div>
-                <h1>About us/Achievements</h1>
+        <section class="bg-slate-400/70 text-center py-5">
+            <div class="grid grid-cols-1">
+                <div>
+                    <!--graphics-->
+                    <div>
+                        <img src="assets/blue-graphic.png" alt="Blue Graphic" class="mx-auto mb-8 w-auto h-24">
+                    </div>
+
+                    <div class=" font-bold text-[34px] text-slate-700 p-4">
+                        <h1>About Us</h1>
+                    </div>
+
+                    <div class="text-slate-700 p-4">
+                        <h2>
+                            The Wastewater Management Authority (WMA) has been established as a corporate body under
+                            the Wastewater Management Authority Act 2000 to be responsible for all matters relating
+                            to the collection, treatment and disposal of wastewater throughout Mauritius.It operates
+                            under the aegis of the Ministry of Energy and Public Utilities.
+                        </h2>
+                    </div>
+                </div>
+
+                <!--line-->
+                <div class="flex justify-center my-4" aria-hidden="true">
+                    <svg class="w-36 h-3 text-blue-900" viewBox="0 0 100 3" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 1.5 L100 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+
+
+                <!--Card Holder-->
+                <div class="flex justify-center py-12">
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-[70px]">
+
+                        <!--Cards for About Us-->
+                        <div class="group relative w-64 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/our-profile.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="ourprofile"
+                            >
+
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->
+                                    <h3 class="text-white text-xl font-bold">
+                                        Our Profile
+                                    </h3>
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        The country's only organisation responsible for the wastewater sector in Mauritius
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="group relative w-64 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/management-team.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="Management Team"
+                            >
+
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->
+                                    <h3 class="text-white text-xl font-bold">
+                                        Management Team
+                                    </h3>
+
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        Profile Of the Management Team of Wastewater Management Authority (WMA)
+                                    </p>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="group relative w-64 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/history.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="History"
+                            >
+
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->    
+                                    <h3 class="text-white text-xl font-bold">
+                                        History
+                                    </h3>
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        The history of the Wastewater Management Authority (WMA) and its impact on Mauritius Since 1960's
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 

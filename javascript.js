@@ -12,7 +12,7 @@ menuBtn.addEventListener('click', () => {
 const imageCarousel = [
     "assets/waves.png",
     "assets/waterDrain.jpg",
-    "assets/laboratory.jpg",
+    "assets/lab.jpg",
     "assets/grasswitwater.jpg",
     "assets/construction.png"
 ]
