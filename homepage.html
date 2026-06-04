@@ -36,7 +36,19 @@
                             <li><a href="#" class="text-black hover:text-white">Tariffs</a></li>
                             <li><a href="#" class="text-black hover:text-white">Procurement</a></li>
                             <li><a href="#" class="text-black hover:text-white">News Rooms</a></li>
-                            <li><a href="#" class="text-black hover:text-white">FAQs</a></li>
+                            <li class="relative group">
+                                <button class="text-black hover:text-white flex items-center gap-1">
+                                    FAQs
+                                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+
+                                <div class="absolute left-0 mt-2 hidden group-hover:block group-focus-within:block bg-white rounded shadow-lg text-left py-2 min-w-[200px] z-40">
+                                    <a href="#" class="block px-4 py-2 text-slate-700 hover:bg-slate-100">Frequently Asked Questions</a>
+                                    <a href="#" class="block px-4 py-2 text-slate-700 hover:bg-slate-100">Chat with WaterCare AI</a>
+                                </div>
+                            </li>
 
                             <!-- Contact Us button -->
                             <li>
@@ -70,7 +82,8 @@
                     <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Tariffs</a></li>
                     <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Procurement</a></li>
                     <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">News Rooms</a></li>
-                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">FAQs</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Frequently Asked Questions</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Chat with WaterCare AI</a></li>
                     <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Contact Us</a></li>
                 </ul>
             </div>
@@ -179,8 +192,10 @@
 
                 <!--Card Holder-->
                 <div class="flex justify-center py-12">
-                    <div class="grid grid-cols-1 md:grid-cols-3 gap-[70px]">
-
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-20">
+                        <div class="md:hidden">
+                            Our Profile
+                        </div>
                         <!--Cards for About Us-->
                         <div class="group relative w-64 h-64 overflow-hidden rounded-xl">
                             <img
@@ -188,7 +203,7 @@
                                 class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
                                 alt="ourprofile"
                             >
-
+                            
                             <!-- Overlay appears on hover -->
                             <div class="hover-effect">
                                 <div class="hover-effect-animation">
@@ -201,6 +216,10 @@
                                     </p>
                                 </div>
                             </div>
+                        </div>
+
+                        <div class="md:hidden">
+                            Our Management Team
                         </div>
 
                         <div class="group relative w-64 h-64 overflow-hidden rounded-xl">
@@ -224,6 +243,10 @@
                                 </div>
 
                             </div>
+                        </div>
+
+                        <div class="md:hidden">
+                            Our History
                         </div>
 
                         <div class="group relative w-64 h-64 overflow-hidden rounded-xl">
@@ -252,9 +275,119 @@
         </section>
 
         <!--corebusiness-->
-        <section class="bg-white">
-            <div>
-                <h1>Core Business</h1>
+        <section class="mt-10 py-5 text-center">
+            <div class="grid grid-cols-1">
+                <div>
+                    <!--graphics-->
+                    <div>
+                        <img src="assets/blue-graphic.png" alt="Blue Graphic" class="mx-auto mb-8 w-auto h-24">
+                    </div>
+
+                    <div class=" font-bold text-[34px] text-slate-100 p-4">
+                        <h1>Core Business</h1>
+                    </div>
+                </div>
+
+                <!--line-->
+                <div class="flex justify-center my-4 mb-12" aria-hidden="true">
+                    <svg class="w-36 h-3 text-blue-900" viewBox="0 0 100 3" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M0 1.5 L100 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                    </svg>
+                </div>
+
+            </div>
+                <div class="flex justify-center">
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
+                        <!--project card-->
+                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/Project.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="Project"
+                            >
+                            
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->
+                                    <h3 class="text-white text-xl font-bold">
+                                        Our Projects
+                                    </h3>
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        The country's only organisation responsible for the wastewater sector in Mauritius
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    <!--opperation Management-->
+                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/Operation-Maintenance.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="ourprofile"
+                            >
+                            
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->
+                                    <h3 class="text-white text-xl font-bold">
+                                        Operation & Maintenance
+                                    </h3>
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        The country's only organisation responsible for the wastewater sector in Mauritius
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    <!--Mechanical & Electrical-->
+                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/Mechanical-Electrical.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="ourprofile"
+                            >
+                            
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->
+                                    <h3 class="text-white text-xl font-bold">
+                                        Mechanical & Electrical
+                                    </h3>
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        The country's only organisation responsible for the wastewater sector in Mauritius
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    <!--Laboratory-->
+                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                            <img
+                                src="assets/laboratory.jpg"
+                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                alt="ourprofile"
+                            >
+                            
+                            <!-- Overlay appears on hover -->
+                            <div class="hover-effect">
+                                <div class="hover-effect-animation">
+                                    <!-- Overlay content -->
+                                    <h3 class="text-white text-xl font-bold">
+                                        Laboratory
+                                    </h3>
+                                    <p class="mt-2 text-white/90 text-sm">
+                                        The country's only organisation responsible for the wastewater sector in Mauritius
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
             </div>
         </section>
 
