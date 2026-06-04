@@ -14,7 +14,7 @@
         <script src="https://cdn.tailwindcss.com"></script>
     </head>
 
-    <body class="relative min-h-screen bg-sky-700">
+    <body class="relative min-h-screen bg-sky-700 overflow-auto md:overflow-scroll">
         <nav class="relative">
             <div class="mx-auto bg-sky-300/75 px-4 border border-grey-500">
                 <div class="flex justify-between items-center">
@@ -275,117 +275,121 @@
         </section>
 
         <!--corebusiness-->
-        <section class="mt-10 py-5 text-center">
-            <div class="grid grid-cols-1">
-                <div>
-                    <!--graphics-->
+        <section class="py-10 text-center bg-cover bg-center bg-no-repeat" style="background-image: url('assets/coral-graphic.png');">
+            <div class="border-4 border-white m-10 p-10">
+                <div class="grid grid-cols-1">
                     <div>
-                        <img src="assets/blue-graphic.png" alt="Blue Graphic" class="mx-auto mb-8 w-auto h-24">
+                        <!--graphics-->
+                        <div>
+                            <img src="assets/purple-before.png" alt="Blue Graphic" class="mx-auto mb-8 w-auto h-24">
+                        </div>
+
+                        <div class=" font-bold text-[34px] text-slate-100 p-4">
+                            <h1>Core Business</h1>
+                        </div>
                     </div>
 
-                    <div class=" font-bold text-[34px] text-slate-100 p-4">
-                        <h1>Core Business</h1>
+                    <!--line-->
+                    <div class="flex justify-center my-4 mb-12" aria-hidden="true">
+                        <svg class="w-36 h-3 text-blue-900" viewBox="0 0 100 3" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M0 1.5 L100 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                        </svg>
                     </div>
                 </div>
 
-                <!--line-->
-                <div class="flex justify-center my-4 mb-12" aria-hidden="true">
-                    <svg class="w-36 h-3 text-blue-900" viewBox="0 0 100 3" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M0 1.5 L100 1.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
-                    </svg>
-                </div>
+                    <div class="flex justify-center">
 
-            </div>
-                <div class="flex justify-center">
-                    <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
-                        <!--project card-->
-                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
-                            <img
-                                src="assets/Project.jpg"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
-                                alt="Project"
-                            >
-                            
-                            <!-- Overlay appears on hover -->
-                            <div class="hover-effect">
-                                <div class="hover-effect-animation">
-                                    <!-- Overlay content -->
-                                    <h3 class="text-white text-xl font-bold">
-                                        Our Projects
-                                    </h3>
-                                    <p class="mt-2 text-white/90 text-sm">
-                                        The country's only organisation responsible for the wastewater sector in Mauritius
-                                    </p>
+                        <div class="grid grid-cols-1 md:grid-cols-4 gap-16">
+
+                            <!--project card-->
+                        <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                                <img
+                                    src="assets/Project.jpg"
+                                    class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                    alt="Project"
+                                >
+                                
+                                <!-- Overlay appears on hover -->
+                                <div class="hover-effect">
+                                    <div class="hover-effect-animation">
+                                        <!-- Overlay content -->
+                                        <h3 class="text-white text-xl font-bold">
+                                            Our Projects
+                                        </h3>
+                                        <p class="mt-2 text-white/90 text-sm">
+                                            The country's only organisation responsible for the wastewater sector in Mauritius
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
-                    <!--opperation Management-->
-                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
-                            <img
-                                src="assets/Operation-Maintenance.jpg"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
-                                alt="ourprofile"
-                            >
-                            
-                            <!-- Overlay appears on hover -->
-                            <div class="hover-effect">
-                                <div class="hover-effect-animation">
-                                    <!-- Overlay content -->
-                                    <h3 class="text-white text-xl font-bold">
-                                        Operation & Maintenance
-                                    </h3>
-                                    <p class="mt-2 text-white/90 text-sm">
-                                        The country's only organisation responsible for the wastewater sector in Mauritius
-                                    </p>
+                        <!--opperation Management-->
+                        <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                                <img
+                                    src="assets/Operation-Maintenance.jpg"
+                                    class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                    alt="ourprofile"
+                                >
+                                
+                                <!-- Overlay appears on hover -->
+                                <div class="hover-effect">
+                                    <div class="hover-effect-animation">
+                                        <!-- Overlay content -->
+                                        <h3 class="text-white text-xl font-bold">
+                                            Operation & Maintenance
+                                        </h3>
+                                        <p class="mt-2 text-white/90 text-sm">
+                                            The country's only organisation responsible for the wastewater sector in Mauritius
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
-                    <!--Mechanical & Electrical-->
-                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
-                            <img
-                                src="assets/Mechanical-Electrical.jpg"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
-                                alt="ourprofile"
-                            >
-                            
-                            <!-- Overlay appears on hover -->
-                            <div class="hover-effect">
-                                <div class="hover-effect-animation">
-                                    <!-- Overlay content -->
-                                    <h3 class="text-white text-xl font-bold">
-                                        Mechanical & Electrical
-                                    </h3>
-                                    <p class="mt-2 text-white/90 text-sm">
-                                        The country's only organisation responsible for the wastewater sector in Mauritius
-                                    </p>
+                        <!--Mechanical & Electrical-->
+                        <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                                <img
+                                    src="assets/Mechanical-Electrical.jpg"
+                                    class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                    alt="ourprofile"
+                                >
+                                
+                                <!-- Overlay appears on hover -->
+                                <div class="hover-effect">
+                                    <div class="hover-effect-animation">
+                                        <!-- Overlay content -->
+                                        <h3 class="text-white text-xl font-bold">
+                                            Mechanical & Electrical
+                                        </h3>
+                                        <p class="mt-2 text-white/90 text-sm">
+                                            The country's only organisation responsible for the wastewater sector in Mauritius
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
-                    <!--Laboratory-->
-                    <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
-                            <img
-                                src="assets/laboratory.jpg"
-                                class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
-                                alt="ourprofile"
-                            >
-                            
-                            <!-- Overlay appears on hover -->
-                            <div class="hover-effect">
-                                <div class="hover-effect-animation">
-                                    <!-- Overlay content -->
-                                    <h3 class="text-white text-xl font-bold">
-                                        Laboratory
-                                    </h3>
-                                    <p class="mt-2 text-white/90 text-sm">
-                                        The country's only organisation responsible for the wastewater sector in Mauritius
-                                    </p>
+                        <!--Laboratory-->
+                        <div class="group relative w-48 h-64 overflow-hidden rounded-xl">
+                                <img
+                                    src="assets/laboratory.jpg"
+                                    class="w-full h-full object-cover transition duration-500 group-hover:scale-110"
+                                    alt="ourprofile"
+                                >
+                                
+                                <!-- Overlay appears on hover -->
+                                <div class="hover-effect">
+                                    <div class="hover-effect-animation">
+                                        <!-- Overlay content -->
+                                        <h3 class="text-white text-xl font-bold">
+                                            Laboratory
+                                        </h3>
+                                        <p class="mt-2 text-white/90 text-sm">
+                                            The country's only organisation responsible for the wastewater sector in Mauritius
+                                        </p>
+                                    </div>
                                 </div>
                             </div>
-                        </div>
 
+                        </div>
                     </div>
                 </div>
             </div>
