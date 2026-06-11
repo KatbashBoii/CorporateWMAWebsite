@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+        
+        <title>WMA Website</title>
+
+        <!-- Meta Description (Improves SEO and search engine previews) -->
+        <meta name="description" content="Welcome to the Website for WMA.">
+
+        <!--StyleSheet-->
+        <link rel="stylesheet" href="./stylesheet.css">
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+
+    <body class="relative min-h-screen overflow-auto bg-gradient-to-b from-sky-300 to-white md:overflow-scroll">
+        <nav class="relative">
+            <div class="mx-auto bg-sky-300/50 px-4">
+                <div class="flex justify-between items-center">
+                    <!--Logo-->
+                    <div>
+                        <div class="p-2">
+                            <a>
+                                <img src="../assets/logo-wma.png" alt="WMA Logo" class="h-10">
+                            </a>
+                        </div>
+                    </div>
+
+                    <!--Desktop navigation-->
+                    <div class="p-4 hidden md:block">
+                        <ul class="flex space-x-4 gap-2 items-center">
+                            <li><a href="homepage.html" class="text-black hover:text-white">Home</a></li>
+                            <li><a href="#" class="text-black hover:text-white">About Us</a></li>
+                            <li><a href="#" class="text-black hover:text-white">Core Business</a></li>
+                            <li><a href="#" class="text-black hover:text-white">Tariffs</a></li>
+                            <li><a href="#" class="text-black hover:text-white">Procurement</a></li>
+                            <li><a href="#" class="text-black hover:text-white">News Rooms</a></li>
+                            <li class="relative group">
+                                <button class="text-black hover:text-white flex items-center gap-1">
+                                    FAQs
+                                    <svg class="w-4 h-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                                    </svg>
+                                </button>
+
+                                <div class="absolute left-0 mt-2 hidden group-hover:block group-focus-within:block bg-white rounded shadow-lg text-left py-2 min-w-[200px] z-40">
+                                    <a href="#" class="block px-4 py-2 text-slate-700 hover:bg-slate-100">Frequently Asked Questions</a>
+                                    <a href="#" class="block px-4 py-2 text-slate-700 hover:bg-slate-100">Chat with WaterCare AI</a>
+                                </div>
+                            </li>
+
+                            <!-- Contact Us button -->
+                            <li>
+                                <div class="bg-cyan-300 rounded-full p-2">
+                                <a href="#" class="text-black hover:text-white">Contact Us</a>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Mobile menu button -->
+                    <div class="md:hidden">
+                        <button class="mobile-menu-button text-black hover:text-white focus:outline-none">
+                            <svg class="h-6 w-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+                            </svg>
+                        </button>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Mobile navigation -->
+            <div class="bg-slate-500/50 mobile-menu p-4 hidden absolute left-0 right-0 top-full z-30 shadow-xl">
+                <ul class="flex flex-col space-y-2 gap-2 text-center">
+                    <li class="hover:border border-red-400">
+                        <a href="homepage.html" class="text-black hover:text-white">Home</a>
+                    </li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">About Us</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Core Business</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Tariffs</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Procurement</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">News Rooms</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Frequently Asked Questions</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Chat with WaterCare AI</a></li>
+                    <li class="hover:border border-red-400"><a href="#" class="text-black hover:text-white">Contact Us</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section>
+
+            <div class="relative flex justify-center p-24">
+
+                <!--Chat bordered Box-->
+                <div class="bg-zinc-200 border border-red-400 h-[800px] w-full p-12 flex flex-col">
+
+                    <!--ChatHeader-->
+                    <div class="grid grid-cols-1 justify-items-center mb-10">
+
+                        <!--ChatHeader info-->
+                        <div class="w-9 h-9">
+                            <img src="assets/robot-svgrepo-com.svg">
+                        </div>
+
+                        <div class="text-2xl">
+                            <h1>
+                                WMAI
+                            </h1>
+                        </div>
+                    </div>
+
+                    <!--chatbox-->
+                    <div class="grid gird-cols-1 gap-8 flex-1 overflow-y-auto mb-4 border-4 border-white/75 p-4" id="chat-body">
+                        <!--chatbot-->
+                        <div class="message bot-message bg-sky-400 rounded-2xl rounded-bl-none px-4 py-2 w-fit h-fit shadow">
+                            <div class="message-text">
+                                Hello! 
+                                <br/>
+                                How can I help YOU!
+                            </div>
+                        </div>
+                        <!--UserResponse-->
+
+                        <!--chatbotThinking-->
+                    </div>
+
+                    <!--ChatFooter-->
+                    <div class="chat-footer flex-shrink-0">
+                        <form action="#" class="chat-form flex gap-2 items-end">
+                            <textarea id="messageInput" placeholder="Message..." class="message-input flex-1 min-w-0"></textarea>
+
+                            <!--Controls-->
+                            <div class="chat-controls">
+                                <button class="bg-emerald-400 text-black p-2 h-12 shadow hover:text-white" type="submit" id="send-message">
+                                    Send
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <script src="chatbotFunc.js"></script>
+
+    </body>

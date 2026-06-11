@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+/* Overlay styles for About Us hover cards */
+.hover-effect {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.65);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  padding: 1rem;
+}
+
+.group:hover .hover-effect {
+  opacity: 1;
+}
+
+.hover-effect-animation {
+  transform: translateY(20px);
+  opacity: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  text-align: center;
+}
+
+.group:hover .hover-effect-animation {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Adding Texts and some other funky things*/
+
+* {
+  font-family: "Roboto Mono", monospace;
+  font-optical-sizing: auto;
+  font-style: normal;
+}
+
+
+
+.chat-body .bot-message .thinking-indicator {
+  display: flex;
+  gap: 4px;
+  padding: 15px;
+
+}
+
+.chat-body .bot-message .thinking-indicator .dot {
+  height: 7px;
+  width: 7px;
+  opacity: 0.8;
+  border-radius: 50%;
+  background:rgba(113, 119, 132, 0.65);
+  animation: dotPulse 1.8s ease-in-out infinite;
+
+}
+
+@keyframes dotPulse {
+  0%, 44% {
+    transform: translateY(0);
+  }
+
+  28% {
+    opacity: 0.5;
+    transform: translateY(-4)
+  }
+
+  44% {
+    opacity: 0.3
+  }
+}

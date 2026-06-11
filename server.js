@@ -1,75 +1,42 @@
 import express from "express";
-import cors from "cors";
+import { GoogleGenAI } from "@google/genai";
 import dotenv from "dotenv";
-
 dotenv.config();
 
 const app = express();
-app.use(cors({ origin: ["http://localhost:5500", "http://127.0.0.1:5500"] })); // adjust as needed for your frontend
 app.use(express.json());
-app.use(express.static("public")); // serve your HTML from a /public folder
+app.use(express.static("public")); // serves your HTML/CSS/JS files
 
-const GEMINI_API_KEY = process.env.GEMINI_API_KEY; // set in your environment
+const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
-const SYSTEM_PROMPT = `You are a helpful assistant for a wastewater services company that operates across an island nation. 
-Your role is to answer questions from customers and members of the public about:
-- Wastewater collection, treatment, and disposal services
-- Billing and account inquiries
-- Reporting issues (blockages, odours, overflows)
-- Environmental compliance and regulations
-- Connection requests for new properties
-- Service outages and maintenance schedules
-- General water and sanitation health guidance
+const systemPromt = `You are a helpful FAQ assistant for the Wastewater Management Authority (WMA) of Mauritius. Answer questions using only the information below. Keep answers short and plain. Never use bold, italics, bullet symbols, or any text formatting.
+                        FAQ KNOWLEDGE BASE:
+                            Services offered by WMA: connecting premises to sewers, issuing industrial discharge permits, permits for wastewater carriers, notary clearances, building clearances, disposal of expired liquid products, water and wastewater testing, and attending to public sewer blockages.
+                            House connection application: free of charge for a first application, subject to a government-approved ceiling.
+                            Building clearance: apply at your respective local authority, not directly with WMA.
+                            Wastewater charges: calculated based on the volume of water consumed.
+                            What gets connected during a house sewer connection: all wastewater outlets including toilet, bathroom, kitchen and laundry.
+                            Rainwater from roofs and yards: should not be connected to the wastewater system. It must be discharged separately into a soakaway.
+                            Oils and greases: excess amounts will overload and damage the wastewater treatment system and may cause blockages.
+                            Bleach and disinfectants: normal household amounts are fine. Excessive bleach will temporarily reduce treatment capacity by killing the microorganisms needed to treat waste.
+                            Not being billed despite being connected to public sewer: contact WMA Customer Care on 206-3000 or visit The Celicourt, Sir Celicourt Antelme Street, Port Louis.
+                            If a question is outside this knowledge base, say you don't have that information and suggest the user contact WMA directly on 206-3000.
+                            `;
 
-Keep responses clear, professional, and concise. If a question is outside your scope (e.g. legal disputes, emergencies), 
-advise the user to call the company directly or contact emergency services. 
-Do NOT make up specific policy details, prices, or contact numbers — instead say "please contact us directly for this information."
-Always remain calm, empathetic, and solution-focused.`;
-
-app.post("/api/chat", async (req, res) => {
-  const { messages } = req.body;
-
-  if (!messages || !Array.isArray(messages)) {
-    return res.status(400).json({ error: "Invalid messages format." });
-  }
-
-  try {
-    // Build Gemini contents array from conversation history
-    const contents = messages.map((m) => ({
-      role: m.role === "assistant" ? "model" : "user",
-      parts: [{ text: m.content }],
-    }));
-
-    const response = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${GEMINI_API_KEY}`,
-      {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          system_instruction: { parts: [{ text: SYSTEM_PROMPT }] },
-          contents,
-          generationConfig: {
-            temperature: 0.4,
-            maxOutputTokens: 512,
-          },
-        }),
-      }
-    );
-
-    if (!response.ok) {
-      const err = await response.json();
-      console.error("Gemini error:", err);
-      return res.status(502).json({ error: "AI service unavailable." });
+app.post("/chat", async (req, res) => {
+    const { message } = req.body;
+    try {
+        const response = await ai.models.generateContent({
+            model: "gemini-3.5-flash",
+            contents: message,
+            config: {
+                systemInstruction: systemPromt,
+            }
+        });
+        res.json({ reply: response.text });
+    } catch (error) {
+        res.status(500).json({ error: "Something went wrong" });
     }
-
-    const data = await response.json();
-    const reply = data.candidates?.[0]?.content?.parts?.[0]?.text ?? "Sorry, I couldn't generate a response.";
-    res.json({ reply });
-  } catch (err) {
-    console.error("Server error:", err);
-    res.status(500).json({ error: "Internal server error." });
-  }
 });
 
-const PORT = process.env.PORT || 5500;
-app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
+app.listen(3000, () => console.log("Server running on http://localhost:3000"));
