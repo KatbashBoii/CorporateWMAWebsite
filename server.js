@@ -1,5 +1,5 @@
 import express from "express";
-import { GoogleGenAI } from "@google/genai";
+import OpenAI from "openai";
 import dotenv from "dotenv";
 dotenv.config();
 
@@ -7,7 +7,7 @@ const app = express();
 app.use(express.json());
 app.use(express.static("public")); // serves your HTML/CSS/JS files
 
-const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
+const ai = new OpenAI({ apiKey: process.env.OPENAI_API_KEY });
 
 const systemPromt = `You are a helpful FAQ assistant for the Wastewater Management Authority (WMA) of Mauritius. Answer questions using only the information below. Keep answers short and plain. Never use bold, italics, bullet symbols, or any text formatting.
                         FAQ KNOWLEDGE BASE:
@@ -26,15 +26,16 @@ const systemPromt = `You are a helpful FAQ assistant for the Wastewater Manageme
 app.post("/chat", async (req, res) => {
     const { message } = req.body;
     try {
-        const response = await ai.models.generateContent({
-            model: "gemini-3.5-flash",
-            contents: message,
-            config: {
-                systemInstruction: systemPromt,
-            }
+        const response = await ai.responses.create({
+            model: "gpt-5.5",
+            reasoning: { effort: "low" },
+            instructions: systemPromt,
+            input: message,
+
         });
-        res.json({ reply: response.text });
+        res.json({ reply: response.output_text });
     } catch (error) {
+        console.error(error);
         res.status(500).json({ error: "Something went wrong" });
     }
 });

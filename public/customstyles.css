@@ -1,0 +1,118 @@
+/* =========================================================
+   custom.css
+   Supplemental styles to bridge the gap between Bootstrap 5
+   and the original Tailwind design (colors, gradients, and
+   a few utility shapes Bootstrap doesn't ship by default).
+   ========================================================= */
+
+:root {
+  --color-sky-300: #7dd3fc;
+  --color-sky-400: #38bdf8;
+  --color-cyan-300: #67e8f9;
+  --color-emerald-400: #34d399;
+  --color-zinc-200: #e4e4e7;
+  --color-red-400: #f87171;
+  --color-slate-500: #64748b;
+}
+
+/* Page background gradient (was: bg-gradient-to-b from-sky-300 to-white) */
+body {
+  min-height: 100vh;
+  background: linear-gradient(to bottom, var(--color-sky-300), #ffffff);
+}
+
+/* Navbar background (was: bg-sky-300/50) */
+.navbar-custom {
+  background-color: rgba(125, 211, 252, 0.5);
+}
+
+/* Generic hover-to-white nav links (was: text-black hover:text-white) */
+.nav-link-custom,
+.dropdown-item-custom {
+  color: #000;
+  transition: color 0.15s ease-in-out;
+}
+.nav-link-custom:hover,
+.nav-link-custom:focus,
+.dropdown-item-custom:hover {
+  color: #fff;
+}
+
+/* Contact Us pill button (was: bg-cyan-300 rounded-full p-2) */
+.contact-pill {
+  background-color: var(--color-cyan-300);
+  border-radius: 50rem;
+}
+
+/* Mobile menu panel (was: bg-slate-500/50) */
+.mobile-menu-custom {
+  background-color: rgba(100, 116, 139, 0.5);
+}
+
+/* Mobile menu item hover border (was: hover:border border-red-400) */
+.mobile-nav-item {
+  border: 1px solid transparent;
+}
+.mobile-nav-item:hover {
+  border-color: var(--color-red-400);
+}
+
+/* Chat container box (was: bg-zinc-200 border border-red-400 h-[800px]) */
+.chat-container {
+  background-color: var(--color-zinc-200);
+  border: 1px solid var(--color-red-400);
+  height: 800px;
+}
+
+/* Chat message area border (was: border-4 border-white/75) */
+.chat-body-custom {
+  border: 4px solid rgba(255, 255, 255, 0.75);
+}
+
+/* Bot message bubble (was: bg-sky-400 rounded-2xl rounded-bl-none w-fit h-fit) */
+.bot-message {
+  background-color: var(--color-sky-400);
+  border-radius: 1rem;
+  border-bottom-left-radius: 0;
+  width: fit-content;
+  height: fit-content;
+}
+
+/* User message bubble - mirrors bot bubble on the right side */
+.user-message {
+  background-color: var(--color-emerald-400);
+  border-radius: 1rem;
+  border-bottom-right-radius: 0;
+  width: fit-content;
+  height: fit-content;
+  margin-left: auto;
+}
+
+/* Send button (was: bg-emerald-400 text-black h-12 hover:text-white) */
+.send-btn {
+  background-color: var(--color-emerald-400);
+  color: #000;
+  height: 48px;
+  transition: color 0.15s ease-in-out;
+}
+.send-btn:hover {
+  color: #fff;
+}
+
+/* Message input (was: flex-1 min-w-0) */
+.message-input {
+  flex: 1 1 auto;
+  min-width: 0;
+  resize: none;
+}
+
+/* Spacing helpers beyond Bootstrap's default scale (max is 5 / 3rem) */
+.mb-10-custom {
+  margin-bottom: 4rem;
+}
+.p-12-custom {
+  padding: 3rem;
+}
+.p-24-custom {
+  padding: 6rem;
+}
